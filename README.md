@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # **OptiMUS**: Optimization Modeling Using mip Solvers and large language models 
 ### Original Repo: https://github.com/teshnizi/OptiMUS
 
@@ -58,3 +59,7 @@ You can download the dataset from [https://huggingface.co/datasets/udell-lab/NLP
 
 
 
+=======
+# OptiMUS_stable
+llm for linear programming
+>>>>>>> f350adf5043cb9933bd7d1ca530bdaa66d9d6744
